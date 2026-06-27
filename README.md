@@ -1,4 +1,4 @@
-# Plan credit
+# Credit Planner
 
 [2024-12]
 A collection of dependency-free Python financial calculators for mortgage repayment, early-payment strategies, acquisition costs, and long-term investment scenarios.
